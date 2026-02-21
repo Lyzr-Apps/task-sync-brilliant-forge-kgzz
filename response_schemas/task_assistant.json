@@ -1,0 +1,17 @@
+{
+  "agent_name": "Task Assistant Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "message": "string",
+    "task": {
+      "title": "string",
+      "priority": "high|medium|low",
+      "dueDate": "string|null",
+      "category": "Work|Study|Personal|Others",
+      "estimatedTime": "string|null"
+    },
+    "tasks": "array|null"
+  }
+}

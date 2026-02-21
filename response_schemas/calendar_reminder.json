@@ -1,0 +1,22 @@
+{
+  "agent_name": "Calendar & Reminder Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "message": "string",
+    "event": {
+      "title": "string",
+      "date": "string",
+      "startTime": "string",
+      "endTime": "string|null",
+      "recurrence": "none|daily|weekly|weekdays|monthly|yearly",
+      "reminderMinutes": "number",
+      "category": "Work|Study|Personal|Others",
+      "attendees": "array|null"
+    },
+    "events": "array|null",
+    "countdown": "string|null",
+    "freeSlots": "array|null"
+  }
+}

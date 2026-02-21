@@ -1,0 +1,12 @@
+{
+  "agents": {
+    "task_assistant": {
+      "agent_id": "699962b32361782dde9da346",
+      "name": "Task Assistant Agent"
+    },
+    "calendar_reminder": {
+      "agent_id": "699962b40fc64800c899bb62",
+      "name": "Calendar & Reminder Agent"
+    }
+  }
+}

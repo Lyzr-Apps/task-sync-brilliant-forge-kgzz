@@ -1,0 +1,18 @@
+{
+  "agent_name": "Task Assistant Agent",
+  "agent_id": "699962b32361782dde9da346",
+  "description": "Parses natural language task input to extract priority, due date, and category; provides intelligent auto-sorting suggestions; helps bulk-organize and re-prioritize tasks; supports quick-add shortcuts by interpreting shorthand commands",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "task": "string",
+    "tasks": "string"
+  },
+  "example_response": {
+    "message": "General response message or suggestion",
+    "task": "sample",
+    "tasks": "sample"
+  }
+}

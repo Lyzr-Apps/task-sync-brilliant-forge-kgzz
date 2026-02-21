@@ -1,0 +1,22 @@
+{
+  "agent_name": "Calendar & Reminder Agent",
+  "agent_id": "699962b40fc64800c899bb62",
+  "description": "Parses natural language event input to extract date, time, recurrence, and attendees; suggests smart notification timing based on event type; manages recurring event patterns; provides countdown summaries and free-slot suggestions",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "event": "string",
+    "events": "string",
+    "countdown": "string",
+    "freeSlots": "string"
+  },
+  "example_response": {
+    "message": "General response message or suggestion",
+    "event": "sample",
+    "events": "sample",
+    "countdown": "sample",
+    "freeSlots": "sample"
+  }
+}
